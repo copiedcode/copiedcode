@@ -1,5 +1,3 @@
-![AI generated photorealistic image of myself in front of a PC](https://codingbasemailimages.s3.eu-central-1.amazonaws.com/rp/copiedcode_github_image.webp)
-
 # Hi, ich bin Raphael 👋
 **Frontend Developer | CEO | Always learning 📖**
 
